@@ -1,5 +1,6 @@
 package org.fentanylsolutions.eyesintheshadows.client;
 
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.ModelBase;
 import net.minecraft.client.renderer.entity.RenderLiving;
 import net.minecraft.entity.Entity;
@@ -25,7 +26,9 @@ public class EyesRenderer extends RenderLiving {
 
     @Override
     protected int shouldRenderPass(EntityLivingBase entity, int pass, float partialTicks) {
-        return pass == 0 ? 1 : -1;
+        // Vanilla's passes ignore invisibility (a spider's eyes still show), and the glow is all there is of the eyes
+        if (pass != 0 || entity.isInvisibleToPlayer(Minecraft.getMinecraft().thePlayer)) return -1;
+        return 1;
     }
 
     @Override
