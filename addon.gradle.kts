@@ -1,12 +1,11 @@
 import net.darkhax.curseforgegradle.TaskPublishCurseForge
 
-val dedicatedServerExcludedMods = listOf("Angelica", "ModularUI2", "Baubles-Expanded")
-
 tasks.withType<JavaExec>().configureEach {
     if (name.startsWith("runServer")) {
         // The GTNH setup adds dependencies to the classpath late, so remove
         // client-only mods immediately before launching a dedicated server.
         doFirst("stripClientOnlyMods") {
+            val dedicatedServerExcludedMods = listOf("Angelica", "ModularUI2", "Baubles-Expanded")
             classpath = classpath.filter { file ->
                 dedicatedServerExcludedMods.none { mod -> file.name.contains(mod, ignoreCase = true) }
             }
