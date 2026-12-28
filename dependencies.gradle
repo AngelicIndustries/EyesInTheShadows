@@ -35,12 +35,12 @@
  */
 dependencies {
     // Shared development mod set from Uralte Zauber
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Angelica:2.2.59:dev")
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Hodgepodge:2.8.28:dev")
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:NotEnoughItems:2.9.35-GTNH:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Angelica:2.2.62:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:Hodgepodge:2.8.38:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:NotEnoughItems:2.9.42-GTNH:dev")
     runtimeOnlyNonPublishable("curse.maven:archaicfix-677782:6785842")
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:GTNHLib:0.12.21:dev")
-    runtimeOnlyNonPublishable("com.github.GTNewHorizons:ModularUI2:2.4.7-1.7.10:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:GTNHLib:0.12.27:dev")
+    runtimeOnlyNonPublishable("com.github.GTNewHorizons:ModularUI2:2.4.9-1.7.10:dev")
     runtimeOnlyNonPublishable("com.falsepattern:forgelin-mc1.7.10:2.4.3-2.4.10")
     runtimeOnlyNonPublishable("dev.dediamondpro.resourcify:VintageResourcify:1.0.5:dev")
     runtimeOnlyNonPublishable("org.fentanylsolutions.vrap:vrap:1.0.1:dev")
@@ -54,7 +54,7 @@ dependencies {
 
     // api("maven.modrinth:carbon-config:ttXTOUmO")
     // Angelica's eye pass API (EyesRendererAngelica), used only when the installed Angelica has it
-    compileOnly("com.github.GTNewHorizons:Angelica:2.2.59:dev") { transitive = false }
+    compileOnly("com.github.GTNewHorizons:Angelica:2.2.62:dev") { transitive = false }
     compileOnly('com.github.GTNewHorizons:Baubles-Expanded:2.3.2-GTNH:dev')
     compileOnlyApi('thaumcraft:Thaumcraft:1.7.10-4.2.3.5:dev') {transitive=false}
     compileOnly('com.github.GTNewHorizons:ForbiddenMagic:0.10.2-GTNH:dev') {exclude module: "Baubles" }
